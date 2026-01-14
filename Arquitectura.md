@@ -1,0 +1,1 @@
+Como está diseñada la arquitectura del proyecto
